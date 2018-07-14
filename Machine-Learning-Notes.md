@@ -10,10 +10,10 @@
 There are 3 main areas of machine learning : 
 
 ### Supervised Learning 
-> 
+> _Involves predictions of labels, values associated with data_
 
 ### Unsupervised Learning
->
+> _Involves finding structure within data_
 
 ### Reinforcement Learning
 > _involves finding a balance between exploration (of uncharted territory) and exploitation (of current knowledge) ..._
