@@ -1,6 +1,4 @@
-# Machine Learning Notes
-
-## Some Definitions
+# Some Definitions
 ### Machine Learning
 
 > _"A field of study that gives computers the ability to learn without being explicitly programmed" [Arthur Samuel]_
@@ -9,7 +7,14 @@
 
 > _“Machine Learning at its most basic is the practice of using algorithms to parse data, learn from it, and then make a determination or prediction about something in the world.” [Michael Copeland]_
 
-* 
-1. ef
-1. 
+There are 3 main areas of machine learning : 
+
+### Supervised Learning 
+> 
+
+### Unsupervised Learning
+>
+
+### Reinforcement Learning
+> _involves finding a balance between exploration (of uncharted territory) and exploitation (of current knowledge) ..._
 
