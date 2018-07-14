@@ -1,6 +1,8 @@
 # Building blocks
 Decision trees
+
 Gradient Descent / stochastic g.d. ... 
+
 Define greedy
 
 # Supervised Learning
