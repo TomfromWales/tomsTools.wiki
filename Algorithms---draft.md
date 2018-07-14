@@ -22,6 +22,8 @@ Neural Networks
 
 Bayesian Networks
 
+Probabalistic graphical models 
+
 Naive Bayes classifier
 
 
