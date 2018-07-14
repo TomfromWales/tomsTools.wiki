@@ -1,3 +1,4 @@
+# Supervised Learning
 Decision Trees
 > Random Forests / Bagging
 
@@ -24,15 +25,13 @@ Bayesian Networks
 Naive Bayes classifier
 
 
-
-...
+# Unsupervised Learning
 
 kMeans clustering
 Hierarchial clustering
-
-...
-
 PCA / SVD / MCA
 
+# Reinforcement Learning
+> Multi-arm bandit
 
-
+# Ensembling / Stacking
